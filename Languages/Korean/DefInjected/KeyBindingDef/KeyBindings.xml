@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AreaFilter_Switch.label>필터 켜기/끄기</AreaFilter_Switch.label>
+  <AreaFilter_List.label>필터 목록 열기/닫기</AreaFilter_List.label>
+</LanguageData>

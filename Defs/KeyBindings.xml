@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- No default keys. Both act on the open tab's filter, or on the colonist bar's when no tab with a filter is open. -->
+  <KeyBindingCategoryDef>
+    <defName>AreaFilter_Keys</defName>
+    <label>area filter</label>
+    <description>Keys for the area filters of the colonist bar and the tabs.</description>
+    <isGameUniversal>true</isGameUniversal>
+  </KeyBindingCategoryDef>
+
+  <KeyBindingDef>
+    <defName>AreaFilter_Switch</defName>
+    <label>filter on / off</label>
+    <category>AreaFilter_Keys</category>
+  </KeyBindingDef>
+
+  <KeyBindingDef>
+    <defName>AreaFilter_List</defName>
+    <label>open / close filter list</label>
+    <category>AreaFilter_Keys</category>
+  </KeyBindingDef>
+</Defs>

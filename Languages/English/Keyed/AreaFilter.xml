@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AF_Manage>Manage...</AF_Manage>
+  <AF_ShowAll>Show all</AF_ShowAll>
+  <AF_FilterTip>Filter by allowed area.</AF_FilterTip>
+  <AF_RowTip>Left-click: show or hide.\nRight-click: show only this. Again: back to before.</AF_RowTip>
+  <AF_PawnCount>Pawns: {0}</AF_PawnCount>
+  <AF_ColorTip>Click to change the color.</AF_ColorTip>
+  <AF_Babies>Babies</AF_Babies>
+  <AF_Downed>Downed</AF_Downed>
+  <AF_Others>Everyone else</AF_Others>
+  <AF_BarFilterTip>Filter the colonist bar by allowed area.</AF_BarFilterTip>
+  <AF_TipHidden>On: {0} hidden.</AF_TipHidden>
+  <AF_TipClicks>Left-click: choose areas.\nRight-click: turn the filter on or off, keeping the choice.</AF_TipClicks>
+  <AF_PasteOtherMap>Copied on another map</AF_PasteOtherMap>
+  <AF_PasteOverTip>Replace this area's shape with the copied one: {0}</AF_PasteOverTip>
+</LanguageData>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Area = Group: Pawn Filter</name>
+  <author>zirize</author>
+  <packageId>zirize.AreaFilter</packageId>
+  <url>https://github.com/zirize/RimWorld-AreaFilter</url>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>voult.betterpawncontrol</li>
+    <li>mehni.numbers</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>mlie.areaunlocker</li>
+    <li>derekbickley.ltocolonygroupsfinal</li>
+    <li>tatakaebird.colonyandanimaltabs</li>
+  </incompatibleWith>
+  <description>Your allowed areas are your groups: pick areas, and the colonist bar and the Work, Schedule, Assign, Mechs and Animals tabs show only their pawns.
+
+- A small funnel button sits in the bottom right corner of each tab; the one for the colonist bar is among the toggle icons at the bottom right. Right-click switches the filter on or off and keeps your choice. Left-click opens a checklist of your areas: left-click a row to show or hide it, right-click to show only that one, and again to go back to your earlier choice. The colonist bar, the colonist tabs (Work, Schedule and Assign share one) the Mechs tab and the Animals tab each keep their own choice. Pen animals count as unrestricted. For colonists the list also has their state (babies, downed, everyone else): a colonist is shown when both the state and the area are checked.
+- Works with Numbers (optional): its colonist and animal tables get a filter of their own.
+- Drafted, mentally broken and dead colonists always stay in the colonist bar.
+- Two optional keys (Options > Keyboard, not set by default): filter on / off, and open / close the filter list. They act on the open tab, or on the colonist bar.
+- The "Manage areas" window works like a bill list: move up / down, rename, copy and paste (as a new area, or over an existing one), delete, expand, shrink, invert. Areas keep the order you give them.
+- Up to 30 areas per map instead of 10, with a wider area column in the Schedule tab so that names stay readable.</description>
+</ModMetaData>
