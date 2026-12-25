@@ -47,10 +47,17 @@ namespace AreaFilter
 
 	// Vanilla squeezes all areas into 273 px. Ask for enough to read the names; the table still shrinks the
 	// column to what the screen allows. +1 for "Unrestricted".
-	[HarmonyPatch(typeof(PawnColumnWorker_AllowedArea), nameof(PawnColumnWorker_AllowedArea.GetOptimalWidth))]
+	// The Animals tab uses AllowedAreaWide, whose override does not call the base method.
+	[HarmonyPatch]
 	public static class Patch_AreaColumnWidth
 	{
 		private const int WidthPerArea = 60;
+
+		public static IEnumerable<MethodBase> TargetMethods()
+		{
+			yield return AccessTools.Method(typeof(PawnColumnWorker_AllowedArea), nameof(PawnColumnWorker_AllowedArea.GetOptimalWidth));
+			yield return AccessTools.Method(typeof(PawnColumnWorker_AllowedAreaWide), nameof(PawnColumnWorker_AllowedAreaWide.GetOptimalWidth));
+		}
 
 		public static void Postfix(ref int __result)
 		{
